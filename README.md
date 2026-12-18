@@ -2,6 +2,13 @@
 
 ## 1. Project Overview
 
+## Live Demo
+
+- **Frontend:** https://bench-book-ashen.vercel.app
+- **Backend API:** https://benchbook-api.onrender.com
+
+The application is deployed using Vercel (frontend), Render (backend), and MongoDB Atlas (database).
+
 BenchBook is a MERN stack web application designed to simplify laboratory equipment booking and maintenance management in educational institutions.
 
 It provides a centralized platform where students can request laboratory equipment for practical sessions, while administrators can manage equipment, approve or reject bookings, and track maintenance activities.
