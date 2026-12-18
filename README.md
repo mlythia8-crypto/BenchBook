@@ -186,3 +186,22 @@ https://github.com/mlythia8-crypto/BenchBook
 **Project:** BenchBook  
 **Domain:** Electronics Laboratory Management  
 **Technology:** MERN Stack
+## 12. Application Screenshots
+
+### Student Login
+![Student Login](screenshots/student-login.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Equipment Booking
+![Equipment Booking](screenshots/equipment-booking.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Admin Equipment Management
+![Admin Equipment Management](screenshots/admin-equipment.png)
+
+### Admin Maintenance Management
+![Admin Maintenance Management](screenshots/admin-maintenance.png)
